@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>JOHNXGG Sports Design Toolkit</title>
+  <link rel="icon" href="assets/icons/icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <img src="assets/icons/icon.svg" alt="" width="40" height="40">
+    <div>
+      <h1><span>JOHNXGG</span> SPORTS DESIGN TOOLKIT</h1>
+      <p>ADVANCED GRAPHIC DESIGN WORKFLOW.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card connection" aria-labelledby="conn-title">
+      <div class="status" id="status" data-state="offline" role="status">
+        <span class="dot"></span><span id="status-text">Iniciando…</span>
+      </div>
+
+      <div id="standalone" hidden>
+        <p>O painel está aberto fora do Photopea. As ferramentas só funcionam dentro dele.</p>
+        <a class="btn primary" id="open-photopea" target="_blank" rel="noopener">Abrir no Photopea com o plugin</a>
+        <p class="hint" id="https-warning" hidden>Publique em HTTPS (GitHub Pages) para gerar o link.</p>
+      </div>
+
+      <div id="embedded" hidden>
+        <h2 id="conn-title">Conexão e documento</h2>
+        <div class="actions">
+          <button class="btn primary" id="btn-connect" type="button">Reconectar</button>
+          <button class="btn" id="btn-document" type="button" data-needs-connection>Ler documento</button>
+          <button class="btn" id="btn-layers" type="button" data-needs-connection>Ler camadas</button>
+        </div>
+        <div id="result" class="result" hidden></div>
+      </div>
+    </section>
+
+    <div id="categories"></div>
+
+    <details class="card">
+      <summary><span>Diagnóstico</span></summary>
+      <pre id="log" class="log"></pre>
+      <button class="btn" id="btn-copy-log" type="button">Copiar diagnóstico</button>
+    </details>
+  </main>
+
+  <div id="toast" class="toast" role="alert" hidden></div>
+
+  <!-- A ordem importa: ponte, registro, módulos e, por último, a interface -->
+  <script src="photopea/bridge.js"></script>
+  <script src="photopea/registry.js"></script>
+  <script src="effects/helpers.js"></script>
+  <script src="effects/text.js"></script>
+  <script src="effects/player.js"></script>
+  <script src="effects/shadow.js"></script>
+  <script src="effects/photo.js"></script>
+  <script src="templates/templates.js"></script>
+  <script src="guides/guides.js"></script>
+  <script src="layers/manager.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
