@@ -1,0 +1,1 @@
+# Templates\nColoque aqui seus arquivos PSD licenciados. A versão atual não inclui templates de terceiros; os botões informam essa ausência.\n
